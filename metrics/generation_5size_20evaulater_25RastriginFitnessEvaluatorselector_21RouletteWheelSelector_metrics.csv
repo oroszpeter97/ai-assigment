@@ -1,0 +1,6 @@
+Generation,PopulationSize,BestFitness,AverageFitness,WorstFitness,FitnessEvaluator,Selector
+0,20,2.01874,15.5386,34.2372,25RastriginFitnessEvaluator,21RouletteWheelSelector
+1,20,1.7716,12.152,36.4602,25RastriginFitnessEvaluator,21RouletteWheelSelector
+2,20,1.34313,10.3408,26.3058,25RastriginFitnessEvaluator,21RouletteWheelSelector
+3,20,1.47529,8.19086,25.3736,25RastriginFitnessEvaluator,21RouletteWheelSelector
+4,20,1.98852,8.86694,27.5013,25RastriginFitnessEvaluator,21RouletteWheelSelector

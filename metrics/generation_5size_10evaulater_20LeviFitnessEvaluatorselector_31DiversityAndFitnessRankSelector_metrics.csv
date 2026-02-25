@@ -1,0 +1,6 @@
+Generation,PopulationSize,BestFitness,AverageFitness,WorstFitness,FitnessEvaluator,Selector
+0,10,0.0248785,1.13635,3.1792,20LeviFitnessEvaluator,31DiversityAndFitnessRankSelector
+1,10,0.393133,1.08645,2.05501,20LeviFitnessEvaluator,31DiversityAndFitnessRankSelector
+2,10,0.117062,0.79071,1.40575,20LeviFitnessEvaluator,31DiversityAndFitnessRankSelector
+3,10,0.0239286,0.791391,1.38839,20LeviFitnessEvaluator,31DiversityAndFitnessRankSelector
+4,10,0.162801,0.981431,1.67858,20LeviFitnessEvaluator,31DiversityAndFitnessRankSelector

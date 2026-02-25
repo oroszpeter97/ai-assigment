@@ -1,0 +1,6 @@
+Generation,PopulationSize,BestFitness,AverageFitness,WorstFitness,FitnessEvaluator,Selector
+0,100,1.33227,7.62631,19.549,25RastriginFitnessEvaluator,12RankSelector
+1,100,1.03848,5.97553,15.4759,25RastriginFitnessEvaluator,12RankSelector
+2,100,1.08548,6.1574,16.1527,25RastriginFitnessEvaluator,12RankSelector
+3,100,1.20979,6.70389,14.1228,25RastriginFitnessEvaluator,12RankSelector
+4,100,1.0938,6.55928,15.0013,25RastriginFitnessEvaluator,12RankSelector

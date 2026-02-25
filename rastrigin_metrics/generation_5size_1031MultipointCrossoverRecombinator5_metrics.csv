@@ -1,0 +1,6 @@
+Generation,PopulationSize,BestFitness,AverageFitness,WorstFitness,RecombinationCount,RecombinatorType
+0,10,0.228654,14.3092,33.3404,5,31MultipointCrossoverRecombinator
+1,10,0.199153,12.0276,36.1448,5,31MultipointCrossoverRecombinator
+2,10,0.30655,11.6586,37.1731,5,31MultipointCrossoverRecombinator
+3,10,0.146341,11.851,35.3521,5,31MultipointCrossoverRecombinator
+4,10,0.16422,12.6564,42.1635,5,31MultipointCrossoverRecombinator

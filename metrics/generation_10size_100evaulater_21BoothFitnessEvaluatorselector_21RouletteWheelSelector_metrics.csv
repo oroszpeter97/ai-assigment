@@ -1,0 +1,11 @@
+Generation,PopulationSize,BestFitness,AverageFitness,WorstFitness,FitnessEvaluator,Selector
+0,100,24.3337,66.7321,122.243,21BoothFitnessEvaluator,21RouletteWheelSelector
+1,100,17.4707,60.4019,118.425,21BoothFitnessEvaluator,21RouletteWheelSelector
+2,100,18.4397,49.3092,116.175,21BoothFitnessEvaluator,21RouletteWheelSelector
+3,100,14.5323,44.3094,118.473,21BoothFitnessEvaluator,21RouletteWheelSelector
+4,100,13.0375,38.9674,88.8006,21BoothFitnessEvaluator,21RouletteWheelSelector
+0,100,10.1316,36.32,92.0362,21BoothFitnessEvaluator,21RouletteWheelSelector
+1,100,6.69701,29.9017,95.3585,21BoothFitnessEvaluator,21RouletteWheelSelector
+2,100,4.87541,24.3531,76.2167,21BoothFitnessEvaluator,21RouletteWheelSelector
+3,100,3.15368,17.9619,47.9321,21BoothFitnessEvaluator,21RouletteWheelSelector
+4,100,2.43374,13.4359,36.0302,21BoothFitnessEvaluator,21RouletteWheelSelector

@@ -1,0 +1,6 @@
+Generation,PopulationSize,BestFitness,AverageFitness,WorstFitness,RecombinationCount,RecombinatorType
+0,10,1.92699,14.7387,31.6175,0,19UniformRecombinator
+1,10,1.24061,9.46909,22.7921,0,19UniformRecombinator
+2,10,3.40555,7.58476,15.8723,0,19UniformRecombinator
+3,10,0.995791,6.83783,12.9983,0,19UniformRecombinator
+4,10,0.47166,5.98811,14.3577,0,19UniformRecombinator

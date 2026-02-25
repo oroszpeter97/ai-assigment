@@ -1,0 +1,11 @@
+Generation,PopulationSize,BestFitness,AverageFitness,WorstFitness,FitnessEvaluator,Selector
+0,50,0.0116836,8.27919,54.4139,20LeviFitnessEvaluator,12RankSelector
+1,50,0.299854,8.56949,52.7994,20LeviFitnessEvaluator,12RankSelector
+2,50,0.0026873,5.47731,55.4028,20LeviFitnessEvaluator,12RankSelector
+3,50,0.0625531,8.94197,76.4781,20LeviFitnessEvaluator,12RankSelector
+4,50,0.0135021,4.13139,48.769,20LeviFitnessEvaluator,12RankSelector
+0,50,0.0144823,0.98084,2.41241,20LeviFitnessEvaluator,12RankSelector
+1,50,0.0293513,3.18142,32.7075,20LeviFitnessEvaluator,12RankSelector
+2,50,0.140537,5.35584,43.6959,20LeviFitnessEvaluator,12RankSelector
+3,50,0.0418072,4.76292,27.3822,20LeviFitnessEvaluator,12RankSelector
+4,50,0.0883522,9.41641,40.8777,20LeviFitnessEvaluator,12RankSelector

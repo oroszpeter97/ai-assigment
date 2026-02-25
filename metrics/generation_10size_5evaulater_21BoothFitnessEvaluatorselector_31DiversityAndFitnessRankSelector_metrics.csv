@@ -1,0 +1,11 @@
+Generation,PopulationSize,BestFitness,AverageFitness,WorstFitness,FitnessEvaluator,Selector
+0,5,38.4859,51.1042,87.7104,21BoothFitnessEvaluator,31DiversityAndFitnessRankSelector
+1,5,30.5446,45.9912,90.5544,21BoothFitnessEvaluator,31DiversityAndFitnessRankSelector
+2,5,26.0791,43.7611,99.6588,21BoothFitnessEvaluator,31DiversityAndFitnessRankSelector
+3,5,22.2655,42.4877,112.026,21BoothFitnessEvaluator,31DiversityAndFitnessRankSelector
+4,5,22.0662,41.2056,102.395,21BoothFitnessEvaluator,31DiversityAndFitnessRankSelector
+0,5,22.3803,56.4544,106.881,21BoothFitnessEvaluator,31DiversityAndFitnessRankSelector
+1,5,22.5232,63.2081,114.671,21BoothFitnessEvaluator,31DiversityAndFitnessRankSelector
+2,5,21.054,42.4411,108.396,21BoothFitnessEvaluator,31DiversityAndFitnessRankSelector
+3,5,19.7872,37.9199,99.0834,21BoothFitnessEvaluator,31DiversityAndFitnessRankSelector
+4,5,15.6327,39.1624,111.174,21BoothFitnessEvaluator,31DiversityAndFitnessRankSelector

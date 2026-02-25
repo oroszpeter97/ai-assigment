@@ -1,0 +1,6 @@
+Generation,PopulationSize,BestFitness,AverageFitness,WorstFitness,FitnessEvaluator,Selector
+0,10,34.6957,43.5839,78.6061,21BoothFitnessEvaluator,12RankSelector
+1,10,29.8859,35.4605,43.1158,21BoothFitnessEvaluator,12RankSelector
+2,10,25.222,31.8704,38.3861,21BoothFitnessEvaluator,12RankSelector
+3,10,19.3265,26.1392,31.1769,21BoothFitnessEvaluator,12RankSelector
+4,10,14.2912,19.2572,26.7493,21BoothFitnessEvaluator,12RankSelector
